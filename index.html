@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Table — Simple Recipes</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">🍲</span>
+        <span class="logo-text">Tasty <em>Table</em></span>
+      </a>
+      <nav class="nav">
+        <a href="#recipes">Recipes</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Cook. Eat. Repeat.</p>
+          <h1>Simple recipes for <span class="highlight">real</span> kitchens</h1>
+          <p class="hero-text">
+            No fancy equipment. No hard-to-find ingredients. Just honest food
+            you can make on a Tuesday night.
+          </p>
+          <div class="hero-actions">
+            <a href="#recipes" class="btn btn-primary">Browse recipes</a>
+            <a href="#about" class="btn btn-ghost">Our story</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="plate">
+            <div class="plate-food"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="container">
+        <h2 class="section-title">Browse by category</h2>
+        <div class="chips" id="categoryChips">
+          <button class="chip is-active" data-category="all">All</button>
+          <button class="chip" data-category="breakfast">Breakfast</button>
+          <button class="chip" data-category="lunch">Lunch</button>
+          <button class="chip" data-category="dinner">Dinner</button>
+          <button class="chip" data-category="dessert">Dessert</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="recipes" id="recipes">
+      <div class="container">
+        <h2 class="section-title">Featured recipes</h2>
+        <div class="recipe-grid" id="recipeGrid"></div>
+        <p class="empty-state" id="emptyState" hidden>No recipes in this category yet.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <h2>Why Tasty Table?</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <span class="about-icon">⏱️</span>
+            <h3>Quick</h3>
+            <p>Most recipes are ready in 30 minutes or less.</p>
+          </div>
+          <div class="about-card">
+            <span class="about-icon">🥕</span>
+            <h3>Everyday</h3>
+            <p>Ingredients you can find at any grocery store.</p>
+          </div>
+          <div class="about-card">
+            <span class="about-icon">📖</span>
+            <h3>Clear</h3>
+            <p>Step-by-step instructions with no guesswork.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Tasty Table. Made with 🍳 and JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-emoji" id="modalEmoji"></div>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-meta" id="modalMeta"></p>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-columns">
+        <div>
+          <h3>Ingredients</h3>
+          <ul id="modalIngredients"></ul>
+        </div>
+        <div>
+          <h3>Steps</h3>
+          <ol id="modalSteps"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
