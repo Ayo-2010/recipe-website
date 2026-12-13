@@ -2,6 +2,14 @@
 
 A simple recipe website for everyday cooking.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Browse 8 recipes with category filters
